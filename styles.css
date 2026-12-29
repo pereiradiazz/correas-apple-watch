@@ -289,6 +289,19 @@ body {
   border-radius: 11px;
 }
 
+.segmented-control.two-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.verified-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--green);
+  background: var(--green-soft);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
 .seg-btn {
   border: none;
   background: transparent;

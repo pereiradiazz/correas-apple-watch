@@ -1,6 +1,61 @@
 const BANDS = [
   {
-    id: "maledan-elastic",
+    id: "ynitec-velcro-46",
+    name: "Ynitec Sport Nylon (Velcro)",
+    brand: "Ynitec",
+    type: "velcro",
+    typeLabel: "Velcro Sport Loop",
+    badge: "4,99 € · Series 11",
+    featured: true,
+    priceUnit: 4.99,
+    priceDisplay: "4,99 €",
+    priceNote: "Precio directo en 46 mm (Negro)",
+    rating: 4.5,
+    reviews: 91,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (Series 11/10)",
+    forearmScore: "Muy buena (ajuste 145–220 mm)",
+    thickness: "Plana · nailon suave sin botones",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "Nailon tejido transpirable + cierre velcro",
+    colorAccent: "#1f6f4a",
+    photos: [
+      "https://m.media-amazon.com/images/I/713T2wpaktL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/711uoK3rPIL._AC_SL1500_.jpg"
+    ],
+    description:
+      "Por debajo de 5 € en negro para el Series 11 de 46 mm. Perfil completamente uniforme sin hebillas duras, velcro muy fiable y amplitud de sobra para subirla al antebrazo.",
+    url: "https://www.amazon.es/dp/B0DM2PPMDX"
+  },
+  {
+    id: "yoohoo-2pack-46",
+    name: "Yoohoo Pack 2 uds. Sport Loop",
+    brand: "Yoohoo",
+    type: "velcro",
+    typeLabel: "Velcro Sport Loop",
+    badge: "Pack 2 · ~4,80 €/ud",
+    isPack: true,
+    featured: true,
+    priceUnit: 4.80,
+    priceDisplay: "~9,59 € (2 uds.)",
+    priceNote: "11,99 € con 20 % dto. → ~4,80 €/ud",
+    rating: 4.5,
+    reviews: 943,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (talla por defecto)",
+    forearmScore: "Muy buena (ajuste milimétrico)",
+    thickness: "Plana · súper ligera",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "Pack de 2 correas con velcro regulable",
+    colorAccent: "#9d2c59",
+    photos: [
+      "https://m.media-amazon.com/images/I/71e3+XTYn1L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71jSIlJfNCL._AC_SL1500_.jpg"
+    ],
+    description:
+      "Opción Amazon y compra maestra para gimnasio: salen a menos de 5 € cada una y te permite lavar la sudada mientras entrenas con la otra.",
+    url: "https://www.amazon.es/dp/B0GPW27LDP"
+  },
+  {
+    id: "maledan-elastic-46",
     name: "Maledan Solo Loop Elástica",
     brand: "Maledan",
     type: "elastic",
@@ -9,11 +64,10 @@ const BANDS = [
     featured: true,
     priceUnit: 7.19,
     priceDisplay: "~7,19 €",
-    priceNote: "7,99 € (10 % dto. al tramitar)",
+    priceNote: "7,99 € (10 % dto. al tramitar · Opción Amazon)",
     rating: 4.6,
     reviews: 1377,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
+    sizeText: "Enlace directo a 44 / 45 / 46 / 49 mm",
     forearmScore: "Excelente (desliza al instante)",
     thickness: "Uniforme · pasador ultrafino",
     schematicTitle: "Sin botones ni hebilla",
@@ -24,24 +78,23 @@ const BANDS = [
       "https://m.media-amazon.com/images/I/71+CyvuSv4L._AC_SL1500_.jpg"
     ],
     description:
-      "La opción más redonda si quieres subir el reloj al antebrazo de un tirón. Nailon elástico muy suave, seca rápido tras sudar y tiene calificación Opción Amazon.",
-    url: "https://www.amazon.es/dp/B0D7S2CC74"
+      "Si quieres subir el Series 11 de 46 mm al antebrazo de un solo tirón sin abrir cierres, esta es la mejor valorada. Nailon elástico muy cómodo y secado rápido.",
+    url: "https://www.amazon.es/dp/B0D7S69LZM"
   },
   {
-    id: "gulemfy-velcro",
+    id: "gulemfy-velcro-46",
     name: "Gulemfy Sport Loop (Velcro)",
     brand: "Gulemfy",
     type: "velcro",
     typeLabel: "Velcro Sport Loop",
-    badge: "Mejor precio 38/42 mm",
-    featured: true,
+    badge: "5,40 € · En negro",
+    featured: false,
     priceUnit: 5.40,
     priceDisplay: "5,40 €",
-    priceNote: "En negro · otros colores 6,44–8,99 €",
+    priceNote: "-23 % sobre 6,99 € en 46 mm (Negro)",
     rating: 4.3,
     reviews: 178,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (talla por defecto)",
     forearmScore: "Muy buena (ajuste en 1 s)",
     thickness: "Plana · nailon doble capa",
     schematicTitle: "Sin botones · Velcro plano",
@@ -52,216 +105,178 @@ const BANDS = [
       "https://m.media-amazon.com/images/I/71DjSkYzyfL._AC_SL1500_.jpg"
     ],
     description:
-      "Justo dentro de tu presupuesto de 5–6 €. Perfil completamente plano sin hebillas rígidas, transpirable y con velcro firme para aflojar y subirla entre series.",
+      "Justo en tu franja de 5–6 € para 46 mm. Perfil completamente plano sin cierres rígidos, transpirable y muy rápida de aflojar entre series.",
     url: "https://www.amazon.es/dp/B0GSW28SZ9"
   },
   {
-    id: "yoohoo-2pack",
-    name: "Yoohoo Pack 2 uds. Sport Loop",
-    brand: "Yoohoo",
-    type: "velcro",
-    typeLabel: "Velcro Sport Loop",
-    badge: "Pack 2 · ~4,80 €/ud",
-    isPack: true,
-    featured: true,
-    priceUnit: 4.80,
-    priceDisplay: "~9,59 € (2 uds.)",
-    priceNote: "~4,80 € por correa con 20 % dto.",
-    rating: 4.5,
-    reviews: 943,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
-    forearmScore: "Muy buena (ajuste milimétrico)",
-    thickness: "Plana · súper ligera",
-    schematicTitle: "Sin botones · Velcro plano",
-    schematicDetail: "2 unidades con velcro suave regulable",
-    colorAccent: "#9d2c59",
-    photos: [
-      "https://m.media-amazon.com/images/I/71e3+XTYn1L._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71jSIlJfNCL._AC_SL1500_.jpg"
-    ],
-    description:
-      "Compra maestra para gimnasio: salen a menos de 5 € cada una y así siempre tienes una limpia mientras lavas la que ha absorbido sudor.",
-    url: "https://www.amazon.es/dp/B0GPW27LDP"
-  },
-  {
-    id: "sunbysun-elastic",
-    name: "Sunbysun Elástica de Nailon",
-    brand: "Sunbysun",
+    id: "sitafu-elastic-46",
+    name: "SITAFU Solo Loop Ultraligera",
+    brand: "SITAFU",
     type: "elastic",
     typeLabel: "Elástica Solo Loop",
-    badge: "Solo 38 mm · < 5 €",
+    badge: "Elástica · 4,99 €",
     featured: false,
     priceUnit: 4.99,
     priceDisplay: "4,99 €",
-    priceNote: "Precio directo sin cupón",
-    rating: 4.3,
-    reviews: 141,
-    sizes: [38],
-    sizeText: "Solo caja pequeña 38 mm (NO vale para 42 mm S1)",
-    limitedSize: true,
+    priceNote: "Precio directo en 46 mm",
+    rating: 4.7,
+    reviews: 14,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm",
     forearmScore: "Excelente (100 % elástica)",
     thickness: "Uniforme · pasador plano",
-    schematicTitle: "Sin botones · Pasador plano",
-    schematicDetail: "Bucle elástico continuo ultraligero",
-    colorAccent: "#1f6f4a",
+    schematicTitle: "Sin botones · Pasador fino",
+    schematicDetail: "Nailon elástico ultraligero sin hebilla",
+    colorAccent: "#0d9488",
     photos: [
-      "https://m.media-amazon.com/images/I/81MNZhkkMfL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/61k0D0AwouL._AC_SL1500_.jpg"
+      "https://m.media-amazon.com/images/I/71wbbEhYOOL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51CMn9W-O6L._AC_SL1500_.jpg"
     ],
     description:
-      "Si tu Series 1 es el de 38 mm, es la forma más barata de tener una correa elástica sin cierres gordos que se desliza hacia el antebrazo sin molestar.",
-    url: "https://www.amazon.es/dp/B0F9WWW3HC"
+      "La correa elástica más barata disponible en 46 mm (menos de 5 €). Tiene menos reseñas que la Maledan pero muy buena nota (4,7 ★) y pesa poquísimo.",
+    url: "https://www.amazon.es/dp/B0GG9PPKYP"
   },
   {
-    id: "yoohoo-single",
-    name: "Yoohoo Sport Loop Individual",
-    brand: "Yoohoo",
+    id: "jrkvniv-2pack-46",
+    name: "Jrkvniv Elástica Trenzada (Pack 2)",
+    brand: "Jrkvniv",
+    type: "elastic",
+    typeLabel: "Elástica Solo Loop",
+    badge: "Pack 2 · ~5,50 €/ud",
+    isPack: true,
+    featured: false,
+    priceUnit: 5.50,
+    priceDisplay: "10,99 € (2 uds.)",
+    priceNote: "~5,50 € por correa elástica",
+    rating: 4.6,
+    reviews: 75,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm",
+    forearmScore: "Excelente (elástica deslizable)",
+    thickness: "Uniforme · pasador metálico fino",
+    schematicTitle: "Sin botones · Trenzada",
+    schematicDetail: "2 unidades elásticas con pasador plano",
+    colorAccent: "#4338ca",
+    photos: [
+      "https://m.media-amazon.com/images/I/71xVORHGslL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/713P5j7CBDL._AC_SL1500_.jpg"
+    ],
+    description:
+      "Si prefieres el formato elástico en vez del velcro y quieres 2 para ir rotando en el gym, salen a 5,50 € cada una con muy buenas opiniones (4,6 ★).",
+    url: "https://www.amazon.es/dp/B0F5PN2HSR"
+  },
+  {
+    id: "olgary-velcro-46",
+    name: "Olgary Deportiva Nailon",
+    brand: "Olgary",
     type: "velcro",
     typeLabel: "Velcro Sport Loop",
-    badge: "+4.600 reseñas",
+    badge: "6,22 € · Series 11",
     featured: false,
-    priceUnit: 6.99,
-    priceDisplay: "6,99 €",
-    priceNote: "Desde 6,99 € (granate) según color",
+    priceUnit: 6.22,
+    priceDisplay: "6,22 €",
+    priceNote: "6,22 € en rojo rosa · otros 7,81–8,27 €",
     rating: 4.4,
-    reviews: 4660,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
-    forearmScore: "Muy buena (ajuste con 1 mano)",
-    thickness: "Plana · malla transpirable",
+    reviews: 89,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (Series 11/10)",
+    forearmScore: "Muy buena (velcro lavable)",
+    thickness: "Plana · conectores reforzados",
     schematicTitle: "Sin botones · Velcro plano",
-    schematicDetail: "Malla transpirable con tira de velcro",
-    colorAccent: "#b91c1c",
+    schematicDetail: "Nailon lavable resistente al sudor",
+    colorAccent: "#be185d",
     photos: [
-      "https://m.media-amazon.com/images/I/811usFSvbQL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/81u3W-s4ctL._AC_SL1500_.jpg"
+      "https://m.media-amazon.com/images/I/71lQe2yDTSL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71MkYc4CjBL._AC_SL1500_.jpg"
     ],
     description:
-      "Uno de los modelos más vendidos y contrastados de Amazon España. Malla de nailon suave que no irrita con el sudor y aguanta lavados frecuentes.",
-    url: "https://www.amazon.es/dp/B0C4T8ZTHM"
+      "Diseñada para aguantar lavados sin desteñir y con conectores reforzados para la caja de 46 mm. Ajuste cómodo sin partes rígidas.",
+    url: "https://www.amazon.es/dp/B0FZ8BTQ4D"
   },
   {
-    id: "amsky-elastic",
+    id: "amsky-elastic-46",
     name: "AMSKY Elástica de Nailon Lisa",
     brand: "AMSKY",
     type: "elastic",
     typeLabel: "Elástica Solo Loop",
-    badge: "4,6 ★ · Ultrafina",
+    badge: "4,6 ★ · Tejido liso",
     featured: false,
     priceUnit: 7.99,
     priceDisplay: "7,99 €",
-    priceNote: "Hasta 10 % dto. comprando varias",
+    priceNote: "Opción Amazon · hasta 10 % en varias",
     rating: 4.6,
     reviews: 1145,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (talla por defecto)",
     forearmScore: "Excelente (elástica continua)",
     thickness: "100 % plana · anilla fina",
     schematicTitle: "Sin botones · Pasador fino",
-    schematicDetail: "Tejido liso suave + anilla plana",
+    schematicDetail: "Tejido liso muy fino + anilla plana",
     colorAccent: "#0f766e",
     photos: [
       "https://m.media-amazon.com/images/I/71U4TCE+dwL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71iS41JvIkL._AC_SL1500_.jpg"
     ],
     description:
-      "Tejido liso muy fino que casi ni se nota en la muñeca. Si no te gusta el tacto trenzado y prefieres suavidad total al deslizarla por el brazo, es ideal.",
+      "Tejido elástico liso (menos rugoso que las trenzadas) y finísimo. Se desliza súper suave por el antebrazo y tiene más de 1.100 reseñas.",
     url: "https://www.amazon.es/dp/B0D41B3GYX"
   },
   {
-    id: "imivio-braided",
-    name: "IMIVIO Solo Loop Trenzada",
-    brand: "IMIVIO",
-    type: "elastic",
-    typeLabel: "Elástica Solo Loop",
-    badge: "Acabado Trenzado",
+    id: "yoohoo-single-46",
+    name: "Yoohoo Sport Loop Individual",
+    brand: "Yoohoo",
+    type: "velcro",
+    typeLabel: "Velcro Sport Loop",
+    badge: "+4.600 reseñas",
     featured: false,
     priceUnit: 7.99,
-    priceDisplay: "7,99 €",
-    priceNote: "En negro · secado rápido",
-    rating: 4.5,
-    reviews: 448,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
-    forearmScore: "Excelente (elástica y flexible)",
-    thickness: "Uniforme · deslizador plano",
-    schematicTitle: "Sin botones · Trenzada",
-    schematicDetail: "Hilo trenzado elástico + pasador plano",
-    colorAccent: "#4338ca",
-    photos: [
-      "https://m.media-amazon.com/images/I/71s5pqmAM6L._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/717tnCuWsTL._AC_SL1500_.jpg"
-    ],
-    description:
-      "Estética trenzada muy bonita también fuera del gimnasio. Resistente a manchas y agua, elástica para recolocarla rápido en cualquier ejercicio.",
-    url: "https://www.amazon.es/dp/B0F1TD9CFB"
-  },
-  {
-    id: "dmveimal-trail",
-    name: "DMVEIMAL Trail Loop Nailon",
-    brand: "DMVEIMAL",
-    type: "trail",
-    typeLabel: "Trail Loop",
-    badge: "Estilo Ultra · 38/42 mm",
-    featured: false,
-    priceUnit: 10.69,
-    priceDisplay: "10,69 €",
-    priceNote: "Sube del presupuesto, estilo Ultra",
+    priceDisplay: "~7,99 €",
+    priceNote: "9,99 € con cupón 20 % en 46 mm",
     rating: 4.4,
-    reviews: 116,
-    sizes: [38, 42],
-    sizeText: "Compatible 38 mm y 42 mm (Series 1)",
-    forearmScore: "Muy buena (lengüeta rápida)",
-    thickness: "Ultrafina · tejido técnico",
-    schematicTitle: "Pespunteado + lengüeta",
-    schematicDetail: "Sin botones · velcro fino con tirador",
-    colorAccent: "#6441a5",
+    reviews: 4660,
+    sizeText: "Enlace directo a 44 / 45 / 46 / 49 mm",
+    forearmScore: "Muy buena (ajuste con 1 mano)",
+    thickness: "Plana · malla transpirable",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "Malla transpirable con tira de velcro",
+    colorAccent: "#b91c1c",
     photos: [
-      "https://m.media-amazon.com/images/I/71tEfqRyVZL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/81ycWNnkT6L._AC_SL1500_.jpg"
+      "https://m.media-amazon.com/images/I/71N1HhujkSL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81PoZLubYkL._AC_SL1500_.jpg"
     ],
     description:
-      "Alternativa estilo Trail Loop oficial de Apple: aún más fina que la Sport Loop normal, ligeramente elástica y con tirador rápido para ajustar en marcha.",
-    url: "https://www.amazon.es/dp/B0G246MWP8"
+      "Uno de los modelos más contrastados de Amazon España en versión 46 mm. (Nota: sale mucho mejor de precio coger el Pack de 2 de Yoohoo arriba por ~9,59 €).",
+    url: "https://www.amazon.es/dp/B0C4T7N4DG"
   },
   {
-    id: "higgs-trail",
+    id: "higgs-trail-46",
     name: "Higgs Trail Loop Nailon",
     brand: "Higgs",
     type: "trail",
     typeLabel: "Trail Loop",
-    badge: "Solo 42 mm · Trail Top",
+    badge: "Estilo Ultra · 46 mm",
     featured: false,
     priceUnit: 10.39,
     priceDisplay: "~10,39 €",
     priceNote: "12,99 € (20 % dto. al tramitar)",
     rating: 4.4,
     reviews: 713,
-    sizes: [42],
-    sizeText: "Solo caja grande 42 mm (Series 1/2/3) / 44-49 mm",
-    limitedSize: true,
+    sizeText: "Verificada 44 / 45 / 46 / 49 mm (talla por defecto)",
     forearmScore: "Muy buena (lengüeta rápida)",
     thickness: "Ultrafina · sin hebillas",
     schematicTitle: "Pespunteado + lengüeta",
     schematicDetail: "Sin botones · velcro fino con tirador",
-    colorAccent: "#c2410c",
+    colorAccent: "#6441a5",
     photos: [
       "https://m.media-amazon.com/images/I/61DiHn8O7CL._AC_SL1500_.jpg",
       "https://m.media-amazon.com/images/I/71PPEJCi+1L._AC_SL1500_.jpg"
     ],
     description:
-      "La Trail Loop con más reseñas si tu Series 1 es de 42 mm y te apetece darte un pequeño capricho con estética deportiva tipo Apple Watch Ultra.",
+      "Se pasa un poco del presupuesto de 6 €, pero en la caja grande de 46 mm queda espectacular: tejido técnico pespunteado ultrafino y lengüeta rápida sin botones.",
     url: "https://www.amazon.es/dp/B0F62QCNTG"
   }
 ];
 
-const STORAGE_FAVS = "aw_gym_bands_favs_v1";
-const STORAGE_SIZE = "aw_gym_bands_size_v1";
-const STORAGE_BANNER = "aw_gym_bands_banner_dismissed_v1";
+const STORAGE_FAVS = "aw_s11_46_favs_v1";
+const STORAGE_BANNER = "aw_s11_46_banner_dismissed_v1";
 
 const state = {
-  size: localStorage.getItem(STORAGE_SIZE) || "all",
   filter: "all",
   sort: "recommended",
   favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_FAVS) || "[]")),
@@ -272,13 +287,11 @@ const state = {
 const bandsGrid = document.getElementById("bandsGrid");
 const emptyState = document.getElementById("emptyState");
 const resultsSummary = document.getElementById("resultsSummary");
-const sizeAlert = document.getElementById("sizeAlert");
 const countAll = document.getElementById("countAll");
 const countFav = document.getElementById("countFav");
 const sortSelect = document.getElementById("sortSelect");
 const iosInstallBanner = document.getElementById("iosInstallBanner");
 const installModal = document.getElementById("installModal");
-const sizeModal = document.getElementById("sizeModal");
 const photoModal = document.getElementById("photoModal");
 const photoModalTitle = document.getElementById("photoModalTitle");
 const photoModalImg = document.getElementById("photoModalImg");
@@ -326,35 +339,13 @@ function renderBandSVG(band) {
   `;
 }
 
-function updateSizeBanner() {
-  document.querySelectorAll(".seg-btn").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.size === state.size);
-  });
-
-  sizeAlert.className = "size-alert";
-  if (state.size === "38") {
-    sizeAlert.classList.add("ok");
-    sizeAlert.innerHTML =
-      "<strong>Series 1 (38 mm):</strong> En Amazon selecciona siempre la opción <strong>38/40/41 mm</strong>.";
-  } else if (state.size === "42") {
-    sizeAlert.classList.add("warn");
-    sizeAlert.innerHTML =
-      "<strong>¡Ojo con 42 mm!</strong> Selecciona <strong>42 mm (Series 1/2/3) / 44/45/49 mm</strong>. NO elijas «42 mm (Series 10)».";
-  } else {
-    sizeAlert.innerHTML =
-      "Mira la parte trasera del reloj: el Series 1 existe en <strong>38 mm</strong> o <strong>42 mm</strong>.";
-  }
-}
-
 function getFilteredBands() {
   let list = BANDS.filter((band) => {
-    if (state.size !== "all" && !band.sizes.includes(Number(state.size))) {
-      return false;
-    }
-    if (state.filter === "budget" && band.priceUnit > 6.5) return false;
+    if (state.filter === "budget" && band.priceUnit > 6.3) return false;
     if (state.filter === "elastic" && band.type !== "elastic") return false;
     if (state.filter === "velcro" && band.type !== "velcro") return false;
     if (state.filter === "trail" && band.type !== "trail") return false;
+    if (state.filter === "pack" && !band.isPack) return false;
     if (state.filter === "favorites" && !state.favorites.has(band.id)) return false;
     return true;
   });
@@ -371,24 +362,26 @@ function getFilteredBands() {
 }
 
 function render() {
-  updateSizeBanner();
-
-  const sizeEligibleCount =
-    state.size === "all"
-      ? BANDS.length
-      : BANDS.filter((b) => b.sizes.includes(Number(state.size))).length;
-  countAll.textContent = sizeEligibleCount;
+  countAll.textContent = BANDS.length;
   countFav.textContent = state.favorites.size;
 
   document.querySelectorAll("#filterChips .chip").forEach((chip) => {
     chip.classList.toggle("active", chip.dataset.filter === state.filter);
   });
 
+  document.querySelectorAll(".seg-btn[data-quick]").forEach((btn) => {
+    btn.classList.toggle(
+      "active",
+      (btn.dataset.quick === "budget" && state.filter === "budget") ||
+      (btn.dataset.quick === "all" && state.filter !== "budget")
+    );
+  });
+
   const filtered = getFilteredBands();
   resultsSummary.textContent =
     filtered.length === 1
-      ? "Mostrando 1 correa"
-      : `Mostrando ${filtered.length} correas`;
+      ? "Mostrando 1 correa para 46 mm"
+      : `Mostrando ${filtered.length} correas para 46 mm`;
 
   if (filtered.length === 0) {
     bandsGrid.innerHTML = "";
@@ -502,14 +495,14 @@ function render() {
             </div>
           </div>
 
-          <div class="size-compat ${band.limitedSize ? "limited" : ""}">
-            <span>${band.limitedSize ? "⚠️" : "✓"}</span>
+          <div class="size-compat">
+            <span>✓</span>
             <span>${band.sizeText}</span>
           </div>
 
           <div class="card-actions">
             <a class="btn-amazon" href="${band.url}" target="_blank" rel="noopener noreferrer">
-              <span>Ver en Amazon España</span>
+              <span>Ver 46 mm en Amazon España</span>
               <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M7 17 17 7M9 7h8v8"/>
               </svg>
@@ -549,10 +542,9 @@ function openPhotoLightbox(bandId) {
 }
 
 // Event Listeners
-document.querySelectorAll(".seg-btn").forEach((btn) => {
+document.querySelectorAll(".seg-btn[data-quick]").forEach((btn) => {
   btn.addEventListener("click", () => {
-    state.size = btn.dataset.size;
-    localStorage.setItem(STORAGE_SIZE, state.size);
+    state.filter = btn.dataset.quick === "budget" ? "budget" : "all";
     render();
   });
 });
@@ -609,11 +601,9 @@ photoModalThumbs.addEventListener("click", (e) => {
 });
 
 document.getElementById("resetFiltersBtn").addEventListener("click", () => {
-  state.size = "all";
   state.filter = "all";
   state.sort = "recommended";
   sortSelect.value = "recommended";
-  localStorage.setItem(STORAGE_SIZE, "all");
   render();
 });
 
@@ -635,13 +625,6 @@ installModal.addEventListener("click", (e) => {
   if (e.target === installModal) closeModal(installModal);
 });
 
-document.getElementById("sizeGuideToggle").addEventListener("click", () => openModal(sizeModal));
-document.getElementById("closeSizeModalBtn").addEventListener("click", () => closeModal(sizeModal));
-document.getElementById("sizeModalOkBtn").addEventListener("click", () => closeModal(sizeModal));
-sizeModal.addEventListener("click", (e) => {
-  if (e.target === sizeModal) closeModal(sizeModal);
-});
-
 document.getElementById("closePhotoModalBtn").addEventListener("click", () => closeModal(photoModal));
 photoModal.addEventListener("click", (e) => {
   if (e.target === photoModal) closeModal(photoModal);
@@ -650,7 +633,6 @@ photoModal.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeModal(installModal);
-    closeModal(sizeModal);
     closeModal(photoModal);
   }
 });

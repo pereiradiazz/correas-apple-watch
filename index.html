@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Correas Gym · Apple Watch Series 1</title>
-  <meta name="description" content="Catálogo práctico de correas cómodas, uniformes y autoajustables para entrenar en el gimnasio con Apple Watch Series 1 (38 mm y 42 mm)." />
+  <title>Correas Gym · Apple Watch Series 11 (46 mm)</title>
+  <meta name="description" content="Selección verificada de correas cómodas, uniformes y autoajustables para entrenar en el gimnasio con Apple Watch Series 11 de 46 mm." />
 
   <!-- PWA & iOS / iPadOS Home Screen App Configuration -->
   <link rel="manifest" href="./manifest.json" />
@@ -12,7 +12,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Correas Watch" />
+  <meta name="apple-mobile-web-app-title" content="Correas 46mm" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
@@ -34,8 +34,8 @@
           </svg>
         </div>
         <div>
-          <h1>Correas para Gimnasio</h1>
-          <p class="subtitle">Apple Watch Series 1 · Cómodas y autoajustables</p>
+          <h1>Correas Gym · 46 mm</h1>
+          <p class="subtitle">Apple Watch Series 11 · Cómodas y autoajustables</p>
         </div>
       </div>
 
@@ -63,30 +63,30 @@
       <button id="dismissBannerBtn" class="icon-close" type="button" aria-label="Cerrar aviso">✕</button>
     </section>
 
-    <!-- Intro + Series 1 Size Picker -->
+    <!-- Intro + Series 11 (46 mm) Fit Verification Card -->
     <section class="hero-card">
       <div class="hero-text">
-        <span class="eyebrow">Selección Amazon España</span>
+        <span class="eyebrow">Apple Watch Series 11 · 46 mm · Amazon España</span>
         <h2>Correas sin partes gordas para subir al antebrazo</h2>
         <p>
-          Todas permiten <strong>deslizar o aflojar el reloj hacia el antebrazo</strong> en el gimnasio
-          sin hebillas duras que molesten. Cada ficha trae <strong>2 fotos reales</strong> y un esquema
-          claro del tipo de cierre y tejido.
+          Las 10 opciones están verificadas para caja de <strong>46 mm</strong>, sin hebillas duras que molesten
+          en el gimnasio y fáciles de <strong>deslizar hacia el antebrazo</strong>. Cada una incluye
+          <strong>2 fotos reales</strong> y el esquema de su tejido y cierre.
         </p>
       </div>
 
       <div class="size-selector-box">
         <div class="size-selector-header">
-          <span class="size-label">Tamaño de tu Series 1</span>
-          <button id="sizeGuideToggle" class="text-link" type="button">¿Cómo mirarlo?</button>
+          <span class="size-label">Tu talla en Amazon (Series 11 · 46 mm)</span>
+          <span class="verified-pill">✓ 10/10 verificadas</span>
         </div>
-        <div class="segmented-control" role="group" aria-label="Tamaño de caja de Apple Watch Series 1">
-          <button class="seg-btn active" data-size="all" type="button">Todos</button>
-          <button class="seg-btn" data-size="38" type="button">38 mm</button>
-          <button class="seg-btn" data-size="42" type="button">42 mm</button>
+        <div class="size-alert ok">
+          <strong>Selecciona siempre:</strong> <strong>44 / 45 / 46 / 49 mm</strong> (enganche grande).<br />
+          Evita <em>38 / 40 / 41 / 42 mm (Series 10/11)</em>, que son para la caja pequeña.
         </div>
-        <div id="sizeAlert" class="size-alert">
-          Mira la parte trasera del reloj: el Series 1 existe en <strong>38 mm</strong> o <strong>42 mm</strong>.
+        <div class="segmented-control two-cols" role="group" aria-label="Filtro rápido de presupuesto">
+          <button class="seg-btn active" data-quick="all" type="button">Todas (10)</button>
+          <button class="seg-btn" data-quick="budget" type="button">Solo ≤ 6 €/ud</button>
         </div>
       </div>
     </section>
@@ -94,16 +94,17 @@
     <!-- Filters & Sort -->
     <section class="controls-bar" aria-label="Filtros de correas">
       <div class="filter-chips" id="filterChips">
-        <button class="chip active" data-filter="all" type="button">Todas <span class="chip-count" id="countAll">9</span></button>
+        <button class="chip active" data-filter="all" type="button">Todas <span class="chip-count" id="countAll">10</span></button>
         <button class="chip" data-filter="budget" type="button">≤ 6 €/ud</button>
         <button class="chip" data-filter="elastic" type="button">Elástica Solo Loop</button>
         <button class="chip" data-filter="velcro" type="button">Velcro Sport Loop</button>
         <button class="chip" data-filter="trail" type="button">Trail Loop</button>
+        <button class="chip" data-filter="pack" type="button">Packs ahorro</button>
         <button class="chip" data-filter="favorites" type="button">★ Favoritas <span class="chip-count" id="countFav">0</span></button>
       </div>
 
       <div class="sort-row">
-        <span id="resultsSummary" class="results-summary">Mostrando 9 correas</span>
+        <span id="resultsSummary" class="results-summary">Mostrando 10 correas para 46 mm</span>
         <label class="sort-label">
           <span>Ordenar:</span>
           <select id="sortSelect" aria-label="Ordenar correas">
@@ -122,8 +123,8 @@
     <!-- Empty State -->
     <section id="emptyState" class="empty-state" hidden>
       <div class="empty-icon">⌚</div>
-      <h3>No hay correas con esos filtros</h3>
-      <p>Prueba a cambiar la talla o quitar algún filtro para ver todas las opciones.</p>
+      <h3>No hay correas con ese filtro</h3>
+      <p>Prueba a quitar el filtro activo para volver a ver las 10 correas de 46 mm.</p>
       <button id="resetFiltersBtn" class="btn-secondary" type="button">Ver todas las correas</button>
     </section>
 
@@ -135,27 +136,27 @@
           <div class="guide-tag tag-elastic">Elástica Solo Loop</div>
           <h3>La más cómoda para subir al antebrazo</h3>
           <p>
-            Nailon elástico continuo con un regulador metálico ultrafino (sin botones ni hebillas).
-            Tiras del reloj hacia el antebrazo antes de la serie y vuelve a su sitio al terminar.
+            Nailon elástico continuo con un pasador metálico ultrafino (sin botones ni hebillas).
+            Deslizas el reloj hacia el antebrazo antes de la serie sin abrir nada y vuelve a su sitio al terminar.
           </p>
           <ul>
-            <li>Cero bultos al apoyar las muñecas</li>
-            <li>Se desliza sin desabrochar nada</li>
-            <li>Modelos: <strong>Maledan</strong>, <strong>AMSKY</strong>, <strong>IMIVIO</strong>, <strong>Sunbysun</strong></li>
+            <li>Cero bultos al doblar la muñeca</li>
+            <li>Desde <strong>4,99 €</strong> (SITAFU) o <strong>~5,50 €/ud</strong> (pack Jrkvniv)</li>
+            <li>Más valoradas: <strong>Maledan</strong> (~7,19 €) y <strong>AMSKY</strong> (7,99 €)</li>
           </ul>
         </article>
 
         <article class="guide-card">
           <div class="guide-tag tag-velcro">Sport Loop (Velcro)</div>
-          <h3>La más económica y ventilada</h3>
+          <h3>La más barata y regulable al milímetro</h3>
           <p>
-            Nailon de doble capa muy ligero con cierre de velcro plano (sin piezas metálicas ni botones).
+            Nailon suave de doble capa con cierre de velcro plano (sin botones ni piezas duras).
             Se afloja en un segundo con una sola mano si se te cargan los antebrazos.
           </p>
           <ul>
-            <li>Muy transpirable con sudor fuerte</li>
-            <li>Se lava fácil bajo el grifo con jabón</li>
-            <li>Modelos: <strong>Gulemfy</strong> (5,40 €) y <strong>Yoohoo</strong> (pack 2 ~4,80 €/ud)</li>
+            <li>Máxima ventilación contra el sudor</li>
+            <li>Desde <strong>4,99 €</strong> (Ynitec) o <strong>5,40 €</strong> (Gulemfy)</li>
+            <li>Top ahorro: <strong>Pack 2 Yoohoo</strong> (~4,80 €/ud)</li>
           </ul>
         </article>
 
@@ -164,12 +165,12 @@
           <h3>Pespunteado fino + lengüeta rápida</h3>
           <p>
             Tejido técnico pespunteado todavía más fino que la Sport Loop, con una pequeña lengüeta
-            para tirar y ajustar sin mirar. Cuesta un poco más (~10 €), pero es comodísima.
+            de tiro rápido para ajustar sin mirar. Sube un poco (~10 €), pero queda de lujo en el 46 mm.
           </p>
           <ul>
             <li>Perfil extrafino sin botones ni hebillas</li>
-            <li>Lengüeta de tiro rápido muy práctica</li>
-            <li>Modelos: <strong>DMVEIMAL</strong> (38/42 mm) y <strong>Higgs</strong> (42 mm)</li>
+            <li>Lengüeta de ajuste instantáneo</li>
+            <li>Recomendada: <strong>Higgs Trail Loop</strong> (~10,39 € con dto.)</li>
           </ul>
         </article>
       </div>
@@ -177,26 +178,26 @@
 
     <!-- Important Tips -->
     <section class="tips-card">
-      <h3>3 detalles clave antes de comprar en Amazon</h3>
+      <h3>3 detalles clave antes de pedir en Amazon</h3>
       <ol>
         <li>
-          <strong>Cuidado con el 42 mm del Series 10:</strong> Si tu Series 1 es de <strong>42 mm</strong>,
-          marca siempre <em>«42 mm (Series 1/2/3) / 44 / 45 / 49 mm»</em>. El 42 mm del Series 10 lleva el enganche pequeño.
+          <strong>Verifica el desplegable de 46 mm:</strong> Aunque los enlaces van directos a la versión grande,
+          confirma antes de pagar que está marcada la opción <em>«44 / 45 / 46 / 49 mm»</em>.
         </li>
         <li>
-          <strong>Cupones al tramitar:</strong> En <em>Maledan</em>, el <em>pack de 2 Yoohoo</em> o <em>Higgs</em>
-          fíjate en la casilla de descuento (10 %–20 %) antes de añadir al carrito.
+          <strong>Activa los descuentos de la ficha:</strong> En <em>Maledan</em> (10 %), <em>Yoohoo Pack 2</em> (20 %),
+          <em>Yoohoo individual</em> (20 %) y <em>Higgs</em> (20 %), marca el cupón/promoción antes de tramitar el pedido.
         </li>
         <li>
-          <strong>Lavado tras el gimnasio:</strong> Aclara el nailon con agua tibia y un poco de jabón neutro cada pocos días;
-          tener un pack de 2 viene genial para alternar mientras seca.
+          <strong>Lavado del nailon tras el gym:</strong> Aclárala bajo el grifo con agua tibia y jabón neutro cada pocos días.
+          Por eso los packs de 2 (<em>Yoohoo</em> o <em>Jrkvniv</em>) vienen genial para rotar mientras se seca una.
         </li>
       </ol>
     </section>
   </main>
 
   <footer class="app-footer">
-    <p>Precios y fotos consultados en Amazon España · Pueden variar según color, talla y promociones activas.</p>
+    <p>Precios, tallas (46 mm) y fotos consultados en Amazon España · Pueden variar según color y promociones activas.</p>
   </footer>
 
   <!-- Lightbox Modal for zooming band photos -->
@@ -240,42 +241,13 @@
             <span class="step-num">3</span>
             <div>
               <strong>Toca «Añadir a pantalla de inicio»</strong>
-              <p>Pulsa <em>Añadir</em> y tendrás el icono <strong>Correas Watch</strong> junto a tus demás apps.</p>
+              <p>Pulsa <em>Añadir</em> y tendrás el icono <strong>Correas 46mm</strong> junto a tus demás apps.</p>
             </div>
           </li>
         </ol>
       </div>
       <div class="modal-footer">
         <button id="modalOkBtn" class="btn-primary" type="button">Entendido</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Size Guide Modal -->
-  <div id="sizeModal" class="modal-backdrop" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle">
-      <div class="modal-header">
-        <h3 id="sizeModalTitle">Cómo saber la talla de tu Series 1</h3>
-        <button id="closeSizeModalBtn" class="icon-close" type="button" aria-label="Cerrar">✕</button>
-      </div>
-      <div class="modal-body">
-        <p class="modal-lead">
-          Dale la vuelta al reloj y mira el texto grabado alrededor del sensor trasero: pondrá
-          <strong>38MM</strong> o <strong>42MM</strong>.
-        </p>
-        <div class="size-table">
-          <div class="size-row">
-            <strong>Si pone 38MM</strong>
-            <span>Compra correas <strong>38 / 40 / 41 mm</strong>.</span>
-          </div>
-          <div class="size-row">
-            <strong>Si pone 42MM</strong>
-            <span>Compra correas <strong>42 mm (Series 1/2/3) / 44 / 45 / 46 / 49 mm</strong>. Evita la opción «42 mm (Series 10)».</span>
-          </div>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button id="sizeModalOkBtn" class="btn-primary" type="button">Perfecto</button>
       </div>
     </div>
   </div>
