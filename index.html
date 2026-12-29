@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Correas Gym · Apple Watch Series 1</title>
+  <meta name="description" content="Selección curada de correas cómodas, uniformes y autoajustables para entrenar en el gimnasio con Apple Watch Series 1 (38 mm y 42 mm)." />
+
+  <!-- PWA & iOS / iPadOS Home Screen App Configuration -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#090c12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Correas Watch" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation / App Bar -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="10" y="2" width="16" height="8" rx="3" fill="#22c55e" opacity="0.9"/>
+            <rect x="10" y="26" width="16" height="8" rx="3" fill="#22c55e" opacity="0.9"/>
+            <rect x="7" y="8" width="22" height="20" rx="6" fill="#111827" stroke="#e2e8f0" stroke-width="2"/>
+            <circle cx="18" cy="18" r="6" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="28 10" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="3" stroke="#38bdf8" stroke-width="2" stroke-dasharray="14 6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Correas Gym</h1>
+          <p class="subtitle">Apple Watch Series 1 · Antebrazo &amp; Comodidad</p>
+        </div>
+      </div>
+
+      <button id="installHelpBtn" class="pill-btn" type="button" aria-label="Cómo añadir a pantalla de inicio">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v12m0-12-4 4m4-4 4 4"/>
+          <path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/>
+        </svg>
+        <span>Instalar App</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- iOS / iPadOS Add to Home Screen Banner (auto-hidden when opened as standalone app) -->
+    <section id="iosInstallBanner" class="install-banner" hidden>
+      <div class="install-banner-content">
+        <div class="install-badge">App para iPhone / iPad</div>
+        <p>
+          Ábrela en <strong>Safari</strong>, pulsa <strong>Compartir</strong>
+          <span class="share-glyph" aria-hidden="true">□↑</span> y elige
+          <strong>«Añadir a pantalla de inicio»</strong> para abrirla como una app a pantalla completa.
+        </p>
+      </div>
+      <button id="dismissBannerBtn" class="icon-close" type="button" aria-label="Cerrar aviso">✕</button>
+    </section>
+
+    <!-- Hero & Series 1 Size Picker -->
+    <section class="hero-card">
+      <div class="hero-text">
+        <span class="eyebrow">Guía práctica · Amazon España</span>
+        <h2>Correas sin bultos y autoajustables para el gimnasio</h2>
+        <p>
+          Todas están elegidas para que puedas <strong>deslizar el reloj hacia el antebrazo</strong>
+          en press, dominadas o kettlebells sin cierres gruesos que se claven y manteniendo un presupuesto contenido.
+        </p>
+      </div>
+
+      <div class="size-selector-box">
+        <div class="size-selector-header">
+          <span class="size-label">¿Qué tamaño tiene tu Series 1?</span>
+          <button id="sizeGuideToggle" class="text-link" type="button">¿Cómo saberlo?</button>
+        </div>
+        <div class="segmented-control" role="group" aria-label="Tamaño de caja de Apple Watch Series 1">
+          <button class="seg-btn active" data-size="all" type="button">Todos</button>
+          <button class="seg-btn" data-size="38" type="button">38 mm</button>
+          <button class="seg-btn" data-size="42" type="button">42 mm</button>
+        </div>
+        <div id="sizeAlert" class="size-alert">
+          Mira la parte trasera del reloj: el Series 1 existe en <strong>38 mm</strong> o <strong>42 mm</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter & Sort Bar -->
+    <section class="controls-bar" aria-label="Filtros de correas">
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" data-filter="all" type="button">Todas <span class="chip-count" id="countAll">9</span></button>
+        <button class="chip" data-filter="budget" type="button">≤ 6 €/ud</button>
+        <button class="chip" data-filter="elastic" type="button">Elástica Solo Loop</button>
+        <button class="chip" data-filter="velcro" type="button">Velcro Sport Loop</button>
+        <button class="chip" data-filter="trail" type="button">Trail Loop</button>
+        <button class="chip" data-filter="favorites" type="button">★ Favoritas <span class="chip-count" id="countFav">0</span></button>
+      </div>
+
+      <div class="sort-row">
+        <span id="resultsSummary" class="results-summary">Mostrando 9 correas</span>
+        <label class="sort-label">
+          <span>Ordenar:</span>
+          <select id="sortSelect" aria-label="Ordenar correas">
+            <option value="recommended">Recomendadas</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="rating-desc">Mejor valoradas</option>
+            <option value="reviews-desc">Más reseñas</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- Bands Grid -->
+    <section id="bandsGrid" class="bands-grid" aria-live="polite"></section>
+
+    <!-- Empty State -->
+    <section id="emptyState" class="empty-state" hidden>
+      <div class="empty-icon">⌚</div>
+      <h3>No hay correas con esos filtros</h3>
+      <p>Prueba a cambiar la talla o quitar algún filtro para ver todas las opciones disponibles.</p>
+      <button id="resetFiltersBtn" class="btn-secondary" type="button">Restablecer filtros</button>
+    </section>
+
+    <!-- Quick Gym Comparison Guide -->
+    <section class="guide-section">
+      <h2>¿Qué tipo elegir para el gimnasio?</h2>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <div class="guide-tag tag-elastic">Elástica Solo Loop</div>
+          <h3>La mejor para subir al antebrazo</h3>
+          <p>
+            Es un bucle continuo de nailon elástico con un regulador metálico ultrafino.
+            No tienes ni que abrirla: tiras hacia arriba del antebrazo antes de la serie y vuelve a su sitio al terminar.
+          </p>
+          <ul>
+            <li>Cero bultos ni hebillas rígidas</li>
+            <li>No corta la circulación al moverla</li>
+            <li>Ideal: <strong>Maledan</strong>, <strong>AMSKY</strong>, <strong>IMIVIO</strong></li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-tag tag-velcro">Sport Loop (Velcro)</div>
+          <h3>La más barata y regulable al milímetro</h3>
+          <p>
+            Nailon de doble capa muy suave y transpirable. Se afloja y aprieta en 1 segundo con una sola mano
+            si se te congestionan los antebrazos entrenando.
+          </p>
+          <ul>
+            <li>Máxima ventilación contra el sudor</li>
+            <li>Fácil de lavar bajo el grifo con jabón neutro</li>
+            <li>Ideal: <strong>Gulemfy</strong> (5,40 €) o <strong>Pack Yoohoo</strong> (~4,80 €/ud)</li>
+          </ul>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-tag tag-trail">Trail Loop</div>
+          <h3>Ultraligera con lengüeta rápida</h3>
+          <p>
+            Inspirada en la correa del Apple Watch Ultra: tejido aún más fino y elástico con una pequeña lengüeta
+            de tiro rápido para ajustar sin mirar. Cuesta un poco más (~10 €), pero es top en comodidad.
+          </p>
+          <ul>
+            <li>Perfil súper fino y elástico</li>
+            <li>Cierre de velcro discreto sin piezas duras</li>
+            <li>Ideal: <strong>DMVEIMAL</strong> (38/42 mm) o <strong>Higgs</strong> (42 mm)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Important Tips -->
+    <section class="tips-card">
+      <h3>3 trucos clave antes de pedir en Amazon</h3>
+      <ol>
+        <li>
+          <strong>Cuidado con los 42 mm del Series 10:</strong> Si tu Series 1 es de <strong>42 mm</strong>,
+          elige siempre <em>«42 mm (Series 1/2/3) / 44 / 45 / 49 mm»</em>. El 42 mm del Series 10 usa enganche pequeño y no ajusta bien.
+        </li>
+        <li>
+          <strong>Descuentos al tramitar:</strong> Algunas correas (como <em>Maledan</em>, el <em>pack de 2 Yoohoo</em> o <em>Higgs</em>)
+          aplican un 10 %–20 % extra marcando la casilla del cupón en la ficha de Amazon.
+        </li>
+        <li>
+          <strong>Higiene del nailon:</strong> Después de entrenar fuerte, aclárala 10 segundos con agua tibia y un poco de jabón neutro.
+          Por eso un pack de 2 (o tener dos correas) viene genial para alternar mientras seca.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Precios y valoraciones consultados en Amazon España · Pueden variar según color, talla y cupones activos.</p>
+  </footer>
+
+  <!-- Install App Modal (iPhone / iPad instructions) -->
+  <div id="installModal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Añadir como App en iPhone y iPad</h3>
+        <button id="closeModalBtn" class="icon-close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <ol class="install-steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong>Abre este enlace en Safari</strong>
+              <p>En iOS y iPadOS, añadir a pantalla de inicio como app funciona directamente desde Safari.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong>Pulsa el botón Compartir</strong>
+              <p>Es el icono del cuadrado con una flecha hacia arriba (abajo en iPhone, arriba a la derecha en iPad).</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong>Toca «Añadir a pantalla de inicio»</strong>
+              <p>Pulsa <em>Añadir</em> y aparecerá el icono <strong>Correas Watch</strong> junto a tus demás apps, abriéndose a pantalla completa.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button id="modalOkBtn" class="btn-primary" type="button">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div id="sizeModal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="sizeModalTitle">
+      <div class="modal-header">
+        <h3 id="sizeModalTitle">Cómo saber la talla de tu Series 1</h3>
+        <button id="closeSizeModalBtn" class="icon-close" type="button" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">
+          Dale la vuelta al Apple Watch y lee el texto grabado alrededor del sensor trasero: pondrá
+          <strong>38MM</strong> o <strong>42MM</strong>.
+        </p>
+        <div class="size-table">
+          <div class="size-row">
+            <strong>Si pone 38MM</strong>
+            <span>Compra correas <strong>38 / 40 / 41 mm</strong> (también compatibles con 42 mm del Series 10).</span>
+          </div>
+          <div class="size-row">
+            <strong>Si pone 42MM</strong>
+            <span>Compra correas <strong>42 mm (Series 1/2/3) / 44 / 45 / 46 / 49 mm</strong>. Evita la opción «42 mm (Series 10)».</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="sizeModalOkBtn" class="btn-primary" type="button">Perfecto</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
