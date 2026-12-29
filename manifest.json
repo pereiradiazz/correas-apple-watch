@@ -1,13 +1,13 @@
 {
   "name": "Correas Gym · Apple Watch Series 1",
   "short_name": "Correas Watch",
-  "description": "Guía y catálogo de correas cómodas, uniformes y autoajustables para entrenar con Apple Watch Series 1.",
+  "description": "Catálogo práctico de correas cómodas, uniformes y autoajustables para entrenar con Apple Watch Series 1.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#090c12",
-  "theme_color": "#090c12",
+  "background_color": "#f6f5f2",
+  "theme_color": "#f6f5f2",
   "lang": "es",
   "icons": [
     {

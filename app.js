@@ -16,7 +16,13 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Excelente (desliza al instante)",
     thickness: "Uniforme · pasador ultrafino",
-    colorAccent: "#38bdf8",
+    schematicTitle: "Sin botones ni hebilla",
+    schematicDetail: "Tejido trenzado elástico + pasador plano",
+    colorAccent: "#2563eb",
+    photos: [
+      "https://m.media-amazon.com/images/I/71A+rnTDJCL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71+CyvuSv4L._AC_SL1500_.jpg"
+    ],
     description:
       "La opción más redonda si quieres subir el reloj al antebrazo de un tirón. Nailon elástico muy suave, seca rápido tras sudar y tiene calificación Opción Amazon.",
     url: "https://www.amazon.es/dp/B0D7S2CC74"
@@ -38,7 +44,13 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Muy buena (ajuste en 1 s)",
     thickness: "Plana · nailon doble capa",
-    colorAccent: "#f59e0b",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "Doble capa suave con cierre de velcro",
+    colorAccent: "#b45309",
+    photos: [
+      "https://m.media-amazon.com/images/I/71YXiVKwx7L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71DjSkYzyfL._AC_SL1500_.jpg"
+    ],
     description:
       "Justo dentro de tu presupuesto de 5–6 €. Perfil completamente plano sin hebillas rígidas, transpirable y con velcro firme para aflojar y subirla entre series.",
     url: "https://www.amazon.es/dp/B0GSW28SZ9"
@@ -61,7 +73,13 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Muy buena (ajuste milimétrico)",
     thickness: "Plana · súper ligera",
-    colorAccent: "#ec4899",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "2 unidades con velcro suave regulable",
+    colorAccent: "#9d2c59",
+    photos: [
+      "https://m.media-amazon.com/images/I/71e3+XTYn1L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71jSIlJfNCL._AC_SL1500_.jpg"
+    ],
     description:
       "Compra maestra para gimnasio: salen a menos de 5 € cada una y así siempre tienes una limpia mientras lavas la que ha absorbido sudor.",
     url: "https://www.amazon.es/dp/B0GPW27LDP"
@@ -84,7 +102,13 @@ const BANDS = [
     limitedSize: true,
     forearmScore: "Excelente (100 % elástica)",
     thickness: "Uniforme · pasador plano",
-    colorAccent: "#22c55e",
+    schematicTitle: "Sin botones · Pasador plano",
+    schematicDetail: "Bucle elástico continuo ultraligero",
+    colorAccent: "#1f6f4a",
+    photos: [
+      "https://m.media-amazon.com/images/I/81MNZhkkMfL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61k0D0AwouL._AC_SL1500_.jpg"
+    ],
     description:
       "Si tu Series 1 es el de 38 mm, es la forma más barata de tener una correa elástica sin cierres gordos que se desliza hacia el antebrazo sin molestar.",
     url: "https://www.amazon.es/dp/B0F9WWW3HC"
@@ -106,7 +130,13 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Muy buena (ajuste con 1 mano)",
     thickness: "Plana · malla transpirable",
-    colorAccent: "#ef4444",
+    schematicTitle: "Sin botones · Velcro plano",
+    schematicDetail: "Malla transpirable con tira de velcro",
+    colorAccent: "#b91c1c",
+    photos: [
+      "https://m.media-amazon.com/images/I/811usFSvbQL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81u3W-s4ctL._AC_SL1500_.jpg"
+    ],
     description:
       "Uno de los modelos más vendidos y contrastados de Amazon España. Malla de nailon suave que no irrita con el sudor y aguanta lavados frecuentes.",
     url: "https://www.amazon.es/dp/B0C4T8ZTHM"
@@ -128,9 +158,15 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Excelente (elástica continua)",
     thickness: "100 % plana · anilla fina",
-    colorAccent: "#06b6d4",
+    schematicTitle: "Sin botones · Pasador fino",
+    schematicDetail: "Tejido liso suave + anilla plana",
+    colorAccent: "#0f766e",
+    photos: [
+      "https://m.media-amazon.com/images/I/71U4TCE+dwL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71iS41JvIkL._AC_SL1500_.jpg"
+    ],
     description:
-      "Tejido liso muy fino que casi ni se nota en la muñeca. Si no te gusta el tacto trenzado y prefieres suavidad total al deslizarla por el brazo, es brutal.",
+      "Tejido liso muy fino que casi ni se nota en la muñeca. Si no te gusta el tacto trenzado y prefieres suavidad total al deslizarla por el brazo, es ideal.",
     url: "https://www.amazon.es/dp/B0D41B3GYX"
   },
   {
@@ -150,9 +186,15 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Excelente (elástica y flexible)",
     thickness: "Uniforme · deslizador plano",
-    colorAccent: "#6366f1",
+    schematicTitle: "Sin botones · Trenzada",
+    schematicDetail: "Hilo trenzado elástico + pasador plano",
+    colorAccent: "#4338ca",
+    photos: [
+      "https://m.media-amazon.com/images/I/71s5pqmAM6L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/717tnCuWsTL._AC_SL1500_.jpg"
+    ],
     description:
-      "Estética trenzada muy chula también fuera del gimnasio. Resistente a manchas y agua, elástica para recolocarla rápido en cualquier ejercicio.",
+      "Estética trenzada muy bonita también fuera del gimnasio. Resistente a manchas y agua, elástica para recolocarla rápido en cualquier ejercicio.",
     url: "https://www.amazon.es/dp/B0F1TD9CFB"
   },
   {
@@ -172,7 +214,13 @@ const BANDS = [
     sizeText: "Compatible 38 mm y 42 mm (Series 1)",
     forearmScore: "Muy buena (lengüeta rápida)",
     thickness: "Ultrafina · tejido técnico",
-    colorAccent: "#a78bfa",
+    schematicTitle: "Pespunteado + lengüeta",
+    schematicDetail: "Sin botones · velcro fino con tirador",
+    colorAccent: "#6441a5",
+    photos: [
+      "https://m.media-amazon.com/images/I/71tEfqRyVZL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81ycWNnkT6L._AC_SL1500_.jpg"
+    ],
     description:
       "Alternativa estilo Trail Loop oficial de Apple: aún más fina que la Sport Loop normal, ligeramente elástica y con tirador rápido para ajustar en marcha.",
     url: "https://www.amazon.es/dp/B0G246MWP8"
@@ -195,9 +243,15 @@ const BANDS = [
     limitedSize: true,
     forearmScore: "Muy buena (lengüeta rápida)",
     thickness: "Ultrafina · sin hebillas",
-    colorAccent: "#fb923c",
+    schematicTitle: "Pespunteado + lengüeta",
+    schematicDetail: "Sin botones · velcro fino con tirador",
+    colorAccent: "#c2410c",
+    photos: [
+      "https://m.media-amazon.com/images/I/61DiHn8O7CL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71PPEJCi+1L._AC_SL1500_.jpg"
+    ],
     description:
-      "La Trail Loop con más reseñas si tu Series 1 es de 42 mm y te apetece darte un pequeño capricho de estética deportiva tipo Apple Watch Ultra.",
+      "La Trail Loop con más reseñas si tu Series 1 es de 42 mm y te apetece darte un pequeño capricho con estética deportiva tipo Apple Watch Ultra.",
     url: "https://www.amazon.es/dp/B0F62QCNTG"
   }
 ];
@@ -210,7 +264,8 @@ const state = {
   size: localStorage.getItem(STORAGE_SIZE) || "all",
   filter: "all",
   sort: "recommended",
-  favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_FAVS) || "[]"))
+  favorites: new Set(JSON.parse(localStorage.getItem(STORAGE_FAVS) || "[]")),
+  activePhoto: {}
 };
 
 // Elements
@@ -224,45 +279,49 @@ const sortSelect = document.getElementById("sortSelect");
 const iosInstallBanner = document.getElementById("iosInstallBanner");
 const installModal = document.getElementById("installModal");
 const sizeModal = document.getElementById("sizeModal");
+const photoModal = document.getElementById("photoModal");
+const photoModalTitle = document.getElementById("photoModalTitle");
+const photoModalImg = document.getElementById("photoModalImg");
+const photoModalThumbs = document.getElementById("photoModalThumbs");
 
 function renderBandSVG(band) {
   const accent = band.colorAccent;
   if (band.type === "elastic") {
     return `
-      <svg viewBox="0 0 260 56" fill="none" aria-hidden="true">
-        <rect x="8" y="18" width="244" height="20" rx="10" fill="${accent}" fill-opacity="0.22" stroke="${accent}" stroke-width="1.6"/>
-        <path d="M22 22 L30 34 M34 22 L42 34 M46 22 L54 34 M58 22 L66 34 M70 22 L78 34 M82 22 L90 34 M170 22 L178 34 M182 22 L190 34 M194 22 L202 34 M206 22 L214 34 M218 22 L226 34 M230 22 L238 34" stroke="${accent}" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round"/>
-        <rect x="196" y="15" width="7" height="26" rx="3" fill="#e2e8f0"/>
-        <rect x="102" y="8" width="56" height="40" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
-        <rect x="108" y="13" width="44" height="30" rx="8" fill="#020617"/>
-        <circle cx="130" cy="28" r="9" stroke="${accent}" stroke-width="2.4" stroke-dasharray="40 16" stroke-linecap="round"/>
+      <svg viewBox="0 0 260 52" fill="none" aria-hidden="true">
+        <rect x="8" y="16" width="244" height="20" rx="10" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="1.5"/>
+        <path d="M22 20 L30 32 M34 20 L42 32 M46 20 L54 32 M58 20 L66 32 M70 20 L78 32 M82 20 L90 32 M170 20 L178 32 M182 20 L190 32 M194 20 L202 32 M206 20 L214 32 M218 20 L226 32 M230 20 L238 32" stroke="${accent}" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="196" y="13" width="7" height="26" rx="3" fill="#4b5563"/>
+        <rect x="103" y="6" width="54" height="40" rx="11" fill="#ffffff" stroke="#52525b" stroke-width="2"/>
+        <rect x="109" y="11" width="42" height="30" rx="7" fill="#1d1d1f"/>
+        <circle cx="130" cy="26" r="8" stroke="#f6f5f2" stroke-width="2" opacity="0.85"/>
       </svg>
     `;
   }
   if (band.type === "trail") {
     return `
-      <svg viewBox="0 0 260 56" fill="none" aria-hidden="true">
-        <rect x="8" y="19" width="244" height="18" rx="9" fill="${accent}" fill-opacity="0.24" stroke="${accent}" stroke-width="1.6"/>
-        <line x1="16" y1="28" x2="98" y2="28" stroke="${accent}" stroke-width="2" stroke-dasharray="4 4"/>
-        <line x1="162" y1="28" x2="242" y2="28" stroke="${accent}" stroke-width="2" stroke-dasharray="4 4"/>
-        <rect x="220" y="15" width="14" height="26" rx="4" fill="#fb923c"/>
-        <rect x="102" y="8" width="56" height="40" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
-        <rect x="108" y="13" width="44" height="30" rx="8" fill="#020617"/>
-        <path d="M118 33 L125 22 L131 29 L136 24 L142 33" stroke="${accent}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg viewBox="0 0 260 52" fill="none" aria-hidden="true">
+        <rect x="8" y="17" width="244" height="18" rx="9" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="1.5"/>
+        <line x1="16" y1="26" x2="98" y2="26" stroke="${accent}" stroke-width="1.8" stroke-dasharray="4 4"/>
+        <line x1="162" y1="26" x2="240" y2="26" stroke="${accent}" stroke-width="1.8" stroke-dasharray="4 4"/>
+        <rect x="220" y="13" width="13" height="26" rx="4" fill="#ea580c"/>
+        <rect x="103" y="6" width="54" height="40" rx="11" fill="#ffffff" stroke="#52525b" stroke-width="2"/>
+        <rect x="109" y="11" width="42" height="30" rx="7" fill="#1d1d1f"/>
+        <path d="M119 31 L125 21 L131 27 L136 22 L141 31" stroke="#f6f5f2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     `;
   }
   // velcro sport loop
   return `
-    <svg viewBox="0 0 260 56" fill="none" aria-hidden="true">
-      <rect x="8" y="17" width="244" height="22" rx="11" fill="${accent}" fill-opacity="0.2" stroke="${accent}" stroke-width="1.6"/>
-      <rect x="184" y="20" width="44" height="16" rx="5" fill="${accent}" fill-opacity="0.45" stroke="${accent}" stroke-width="1.2"/>
-      <circle cx="194" cy="28" r="1.5" fill="#fff"/>
-      <circle cx="204" cy="28" r="1.5" fill="#fff"/>
-      <circle cx="214" cy="28" r="1.5" fill="#fff"/>
-      <rect x="102" y="8" width="56" height="40" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
-      <rect x="108" y="13" width="44" height="30" rx="8" fill="#020617"/>
-      <rect x="118" y="23" width="24" height="10" rx="5" stroke="${accent}" stroke-width="2.2"/>
+    <svg viewBox="0 0 260 52" fill="none" aria-hidden="true">
+      <rect x="8" y="15" width="244" height="22" rx="11" fill="${accent}" fill-opacity="0.13" stroke="${accent}" stroke-width="1.5"/>
+      <rect x="184" y="18" width="44" height="16" rx="5" fill="${accent}" fill-opacity="0.28" stroke="${accent}" stroke-width="1.2"/>
+      <circle cx="195" cy="26" r="1.7" fill="${accent}"/>
+      <circle cx="206" cy="26" r="1.7" fill="${accent}"/>
+      <circle cx="217" cy="26" r="1.7" fill="${accent}"/>
+      <rect x="103" y="6" width="54" height="40" rx="11" fill="#ffffff" stroke="#52525b" stroke-width="2"/>
+      <rect x="109" y="11" width="42" height="30" rx="7" fill="#1d1d1f"/>
+      <rect x="119" y="21" width="22" height="10" rx="5" stroke="#f6f5f2" stroke-width="2"/>
     </svg>
   `;
 }
@@ -341,6 +400,8 @@ function render() {
   bandsGrid.innerHTML = filtered
     .map((band) => {
       const isFav = state.favorites.has(band.id);
+      const photoIdx = state.activePhoto[band.id] || 0;
+      const currentPhoto = band.photos[photoIdx] || band.photos[0];
       const typeClass =
         band.type === "elastic"
           ? "badge-type-elastic"
@@ -366,8 +427,50 @@ function render() {
             </button>
           </div>
 
-          <div class="band-visual">
-            ${renderBandSVG(band)}
+          <div class="photo-gallery">
+            <button
+              class="photo-main-btn"
+              type="button"
+              data-zoom="${band.id}"
+              aria-label="Ampliar foto de ${band.name}"
+            >
+              <img
+                src="${currentPhoto}"
+                alt="${band.name} - foto ${photoIdx + 1}"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="photo-zoom-hint">Ampliar</span>
+            </button>
+
+            <div class="photo-thumbs">
+              ${band.photos
+                .map(
+                  (src, idx) => `
+                  <button
+                    class="thumb-btn ${idx === photoIdx ? "active" : ""}"
+                    type="button"
+                    data-band="${band.id}"
+                    data-photo-idx="${idx}"
+                    aria-label="Ver foto ${idx + 1} de ${band.name}"
+                  >
+                    <img src="${src}" alt="" loading="lazy" referrerpolicy="no-referrer" />
+                    <span>Foto ${idx + 1}</span>
+                  </button>
+                `
+                )
+                .join("")}
+            </div>
+          </div>
+
+          <div class="schematic-box">
+            <div class="schematic-header">
+              <span class="schematic-label">${band.schematicTitle}</span>
+              <span class="schematic-note">${band.schematicDetail}</span>
+            </div>
+            <div class="schematic-svg-wrap">
+              ${renderBandSVG(band)}
+            </div>
           </div>
 
           <div class="band-title-group">
@@ -407,7 +510,7 @@ function render() {
           <div class="card-actions">
             <a class="btn-amazon" href="${band.url}" target="_blank" rel="noopener noreferrer">
               <span>Ver en Amazon España</span>
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M7 17 17 7M9 7h8v8"/>
               </svg>
             </a>
@@ -416,6 +519,33 @@ function render() {
       `;
     })
     .join("");
+}
+
+function openPhotoLightbox(bandId) {
+  const band = BANDS.find((b) => b.id === bandId);
+  if (!band) return;
+  const idx = state.activePhoto[bandId] || 0;
+  photoModalTitle.textContent = band.name;
+  photoModalImg.src = band.photos[idx];
+  photoModalImg.alt = `${band.name} - foto ${idx + 1}`;
+
+  photoModalThumbs.innerHTML = band.photos
+    .map(
+      (src, i) => `
+      <button
+        class="thumb-btn ${i === idx ? "active" : ""}"
+        type="button"
+        data-modal-band="${band.id}"
+        data-modal-idx="${i}"
+      >
+        <img src="${src}" alt="" referrerpolicy="no-referrer" />
+        <span>Foto ${i + 1}</span>
+      </button>
+    `
+    )
+    .join("");
+
+  openModal(photoModal);
 }
 
 // Event Listeners
@@ -441,15 +571,41 @@ sortSelect.addEventListener("change", () => {
 
 bandsGrid.addEventListener("click", (e) => {
   const favBtn = e.target.closest("[data-fav]");
-  if (!favBtn) return;
-  const id = favBtn.dataset.fav;
-  if (state.favorites.has(id)) {
-    state.favorites.delete(id);
-  } else {
-    state.favorites.add(id);
+  if (favBtn) {
+    const id = favBtn.dataset.fav;
+    if (state.favorites.has(id)) {
+      state.favorites.delete(id);
+    } else {
+      state.favorites.add(id);
+    }
+    localStorage.setItem(STORAGE_FAVS, JSON.stringify([...state.favorites]));
+    render();
+    return;
   }
-  localStorage.setItem(STORAGE_FAVS, JSON.stringify([...state.favorites]));
+
+  const thumbBtn = e.target.closest("[data-photo-idx]");
+  if (thumbBtn) {
+    const bandId = thumbBtn.dataset.band;
+    const idx = Number(thumbBtn.dataset.photoIdx);
+    state.activePhoto[bandId] = idx;
+    render();
+    return;
+  }
+
+  const zoomBtn = e.target.closest("[data-zoom]");
+  if (zoomBtn) {
+    openPhotoLightbox(zoomBtn.dataset.zoom);
+  }
+});
+
+photoModalThumbs.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-modal-idx]");
+  if (!btn) return;
+  const bandId = btn.dataset.modalBand;
+  const idx = Number(btn.dataset.modalIdx);
+  state.activePhoto[bandId] = idx;
   render();
+  openPhotoLightbox(bandId);
 });
 
 document.getElementById("resetFiltersBtn").addEventListener("click", () => {
@@ -486,14 +642,20 @@ sizeModal.addEventListener("click", (e) => {
   if (e.target === sizeModal) closeModal(sizeModal);
 });
 
+document.getElementById("closePhotoModalBtn").addEventListener("click", () => closeModal(photoModal));
+photoModal.addEventListener("click", (e) => {
+  if (e.target === photoModal) closeModal(photoModal);
+});
+
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeModal(installModal);
     closeModal(sizeModal);
+    closeModal(photoModal);
   }
 });
 
-// Standalone PWA detection (hide install banner when launched as an iOS/iPadOS Home Screen app)
+// Standalone PWA detection
 const isStandalone =
   window.matchMedia("(display-mode: standalone)").matches ||
   window.navigator.standalone === true;
@@ -511,7 +673,7 @@ document.getElementById("dismissBannerBtn").addEventListener("click", () => {
   localStorage.setItem(STORAGE_BANNER, "1");
 });
 
-// Register Service Worker for offline PWA support
+// Register Service Worker
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
